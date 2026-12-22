@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "7.9",
-  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.9/leveling.apk",
-  "notas": "Teste da atualização automática v2. Se você está lendo isso no aviso, funcionou!"
+  "versionCode": 26,
+  "versionName": "7.10",
+  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.10/leveling.apk",
+  "notas": "Aviso de atualização ao abrir o app, com opção de atualizar ou deixar pra depois."
 }
