@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "7.16",
-  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.16/leveling.apk",
-  "notas": "Correção: missão diária não feita agora vai pra Missões perdidas ao virar o dia."
+  "versionCode": 34,
+  "versionName": "7.17",
+  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.17/leveling.apk",
+  "notas": "Diária tem prazo até meia-noite; completou, ela sai e volta à meia-noite."
 }
