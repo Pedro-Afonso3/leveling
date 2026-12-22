@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "7.19",
-  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.19/leveling.apk",
-  "notas": "Avisos de prazo 1 hora e 30 minutos antes de vencer."
+  "versionCode": 38,
+  "versionName": "7.20",
+  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.20/leveling.apk",
+  "notas": "Diária solo não feita: perde o dobro de XP e moedas à meia-noite."
 }
