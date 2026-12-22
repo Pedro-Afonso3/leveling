@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "7.10",
-  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.10/leveling.apk",
-  "notas": "Aviso de atualização ao abrir o app, com opção de atualizar ou deixar pra depois."
+  "versionCode": 27,
+  "versionName": "7.11",
+  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.11/leveling.apk",
+  "notas": "Download da atualização vai pra pasta Downloads e pede permissão de instalar."
 }
