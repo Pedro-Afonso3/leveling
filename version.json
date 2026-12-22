@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "7.13",
-  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.13/leveling.apk",
-  "notas": "O aviso de atualização aparece uma vez por versão. Tocou em Depois, só volta na próxima."
+  "versionCode": 30,
+  "versionName": "7.14",
+  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.14/leveling.apk",
+  "notas": "Backup automático com e-mail e senha. Sem código pra guardar!"
 }
