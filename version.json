@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "7.15",
-  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.15/leveling.apk",
-  "notas": "Correção do backup com e-mail + confirmar e mostrar senha."
+  "versionCode": 33,
+  "versionName": "7.16",
+  "apk": "https://github.com/Pedro-Afonso3/leveling/releases/download/v7.16/leveling.apk",
+  "notas": "Correção: missão diária não feita agora vai pra Missões perdidas ao virar o dia."
 }
